@@ -1,0 +1,74 @@
+/* Selector universal */
+* {
+    box-sizing: border-box;
+}
+
+/* Selector de elemento */
+p {
+    line-height: 1.6;
+}
+
+/* Selector de clase */
+.destacado {
+    background-color: yellow;
+}
+
+/* Selector de ID */
+#encabezado-principal {
+    font-size: 5rem;
+}
+
+/* Selector de atributo */
+input[type="email"] {
+    border-color: blue;
+    border-radius: 20px 10px 20px 10px;
+}
+
+/* Selectores combinados */
+.contenedor p {           
+    margin-bottom: 1rem;
+}
+
+.sidebar > ul {           
+    list-style:circle;
+}
+
+h2 + p {                  
+    font-weight: bold;
+}
+
+h2 ~ p {                  
+    color: cyan;
+}
+
+
+
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+h2, h1{
+    color: #71436A;
+}
+
+h1:hover {
+    color: red;
+    transition: 2s;
+}
+
+h2:hover {
+    color: red;
+    transition: 2s;
+}
+
+td, th {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #dddddd;
+}
